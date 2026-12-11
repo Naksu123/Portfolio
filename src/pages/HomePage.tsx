@@ -13,7 +13,6 @@ import { PageTransition } from '../components/layout/PageTransition';
 import { HeroStage } from '../components/three/HeroStage';
 import { WattipidPhone3D } from '../components/three/WattipidPhone3D';
 import { MediaSlot } from '../components/ui/MediaSlot';
-import { PlaceholderBadge } from '../components/ui/PlaceholderBadge';
 import { TiltCard3D } from '../components/ui/TiltCard3D';
 import { PROFILE_DATA } from '../data/profile';
 import { PROJECTS } from '../data/projects';
@@ -404,7 +403,6 @@ export function HomePage() {
                 Skills & Areas of Study
               </h2>
             </div>
-            <PlaceholderBadge label="Editable in src/data/profile.ts" />
           </div>
 
           <p className="mt-3 max-w-2xl text-sm text-[var(--ink-dark-muted)]">

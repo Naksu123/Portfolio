@@ -37,7 +37,7 @@ export const PROFILE_DATA = {
   profileImagePrompt: 'Drop your portrait photo in public/assets/profile/ and update src/data/profile.ts',
   resumePath: '/files/Lemuel_Ballaran_Resume.pdf',
   editableSkillsNote:
-    'Listing technologies verified in your existing portfolio alongside your stated BSIT focus areas. Add new frameworks or tools anytime in src/data/profile.ts.',
+    'Core languages, development tools, and web development disciplines applied across academic and capstone projects.',
   skillGroups: [
     {
       id: 'frontend',
