@@ -164,7 +164,7 @@ export function HomePage() {
                   01 / About Me
                 </p>
                 <h2 className="mt-3 font-display text-3xl font-bold tracking-tight text-[var(--ink-dark)] sm:text-4xl">
-                  Building purposeful software with clarity and discipline.
+                  Building functional, user-friendly web experiences with clarity.
                 </h2>
 
                 <div className="mt-6 space-y-4 text-base leading-relaxed text-[var(--ink-dark-muted)] sm:text-lg">
