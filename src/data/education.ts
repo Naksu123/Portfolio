@@ -25,11 +25,11 @@ export const EDUCATION_RECORDS: EducationRecord[] = [
     yearIsPlaceholder: false,
     statusLabel: '4th-Year Student',
     description:
-      'Currently pursuing a Bachelor of Science in Information Technology as a 4th-Year student, building practical competence across software development, web development, mobile applications, cloud computing, and data science.',
+      'Currently pursuing a Bachelor of Science in Information Technology as a 4th-Year student, focusing on web development, full-stack web applications, responsive UI design, mobile applications, and database management.',
     highlights: [
       '4th-Year BSIT Student',
       "Consistent Dean's Lister (1st–3rd Year College, A.Y. 2023–2026)",
-      'Focus areas: Software Development, Web Development, Mobile Applications, Cloud Computing & Data Science',
+      'Focus areas: Web Development, Frontend & UI/UX Design, Full-Stack Web Apps, Mobile Applications & Database Systems',
     ],
     logoImage: '/assets/education/unor-logo.png',
     isVerified: true,

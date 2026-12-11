@@ -38,8 +38,9 @@ export function Footer() {
             </div>
 
             <p className="mt-4 max-w-md text-sm leading-relaxed text-[var(--ink-light-muted)]">
-              Focused on software development, web development, mobile applications, cloud computing,
-              and data science. Designed for internship, OJT, and software engineering opportunities.
+              Aspiring Web Developer focused on building clean, responsive, user-friendly web
+              applications, full-stack systems, and modern interfaces. Open for OJT, internship, and
+              web development opportunities.
             </p>
 
             <div className="mt-5 flex flex-wrap items-center gap-2.5">

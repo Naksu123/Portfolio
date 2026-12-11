@@ -5,10 +5,10 @@ import { WebGLErrorBoundary } from './WebGLErrorBoundary';
 const HeroScene3D = lazy(() => import('./HeroScene3D'));
 
 const LENS_OPTIONS: { id: HeroLens; label: string; caption: string }[] = [
-  { id: 'all', label: 'All Systems', caption: 'Integrated BSIT Architecture' },
-  { id: 'web-mobile', label: 'Web & Mobile', caption: 'Interactive Interfaces & Apps' },
-  { id: 'cloud', label: 'Cloud', caption: 'AWS Cloud Computing Focus' },
-  { id: 'data', label: 'Data Science', caption: 'Analysis & Valuation Modeling' },
+  { id: 'all', label: 'Full-Stack', caption: 'End-to-End Web Architecture' },
+  { id: 'web-mobile', label: 'Frontend UI', caption: 'Responsive Web & Interfaces' },
+  { id: 'cloud', label: 'Backend & API', caption: 'REST APIs & Server Logic' },
+  { id: 'data', label: 'Databases', caption: 'Structured SQL & App Data' },
 ];
 
 function ArchitecturalFallback({ lens }: { lens: HeroLens }) {

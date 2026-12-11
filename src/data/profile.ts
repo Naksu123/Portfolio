@@ -12,22 +12,22 @@ export interface SkillGroup {
 export const PROFILE_DATA = {
   fullName: 'Lemuel A. Ballaran',
   monogram: 'LB',
-  title: 'Aspiring Software Developer',
+  title: 'Aspiring Web Developer',
   educationStatus: '4th-Year BSIT Student',
   school: 'University of Negros Occidental–Recoletos',
   location: 'Bacolod City, Philippines',
   focusAreas: [
-    'Software Development',
     'Web Development',
+    'Frontend & UI/UX Design',
+    'Full-Stack Web Apps',
     'Mobile Applications',
-    'Cloud Computing',
-    'Data Science',
+    'Database Systems',
   ],
   shortIntro:
-    'A 4th-Year BSIT student at the University of Negros Occidental–Recoletos focused on building thoughtful software across web, mobile, cloud computing, and data science.',
+    'A 4th-Year BSIT student at the University of Negros Occidental–Recoletos passionate about designing and building clean, functional, user-friendly web applications.',
   aboutParagraphs: [
-    'I am Lemuel A. Ballaran, a 4th-Year Bachelor of Science in Information Technology student at the University of Negros Occidental–Recoletos. My academic work centers on translating real-world needs—from early childhood learning and energy monitoring to inventory organization and cloud architecture—into structured, usable software.',
-    'Across my coursework and capstone projects, I explore software development, web development, mobile applications, cloud computing, and data science. I care deeply about maintainable code, clear user interfaces, and honest engineering that puts practical usability first.',
+    'I am Lemuel A. Ballaran, a 4th-Year Bachelor of Science in Information Technology student at the University of Negros Occidental–Recoletos. My academic and capstone work centers on turning practical ideas into functional, user-friendly web applications—from early childhood learning platforms and dormitory energy dashboards to inventory management systems.',
+    'I focus on web development, responsive frontend design, full-stack web applications, and relational databases. I care deeply about writing clean, organized, and maintainable code that delivers efficient, positive user experiences.',
   ],
   /**
    * Drop your portrait inside public/assets/profile/ (e.g. portrait.jpg)
@@ -79,11 +79,11 @@ export const PROFILE_DATA = {
       title: 'Core Focus Areas',
       subtitle: 'Primary Domains of Study & Practice',
       items: [
-        { name: 'Software Development' },
         { name: 'Web Development' },
+        { name: 'Frontend & UI/UX Design' },
+        { name: 'Full-Stack Web Apps' },
         { name: 'Mobile Applications' },
-        { name: 'Cloud Computing' },
-        { name: 'Data Science' },
+        { name: 'Database Systems' },
       ],
     },
   ] as SkillGroup[],
