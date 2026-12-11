@@ -1,0 +1,137 @@
+@import "tailwindcss";
+
+:root {
+  /* Dark Charcoal Surfaces */
+  --charcoal-deep: #141514;
+  --charcoal: #1A1C1B;
+  --charcoal-elevated: #232624;
+  --charcoal-border: rgba(244, 241, 234, 0.10);
+  --charcoal-border-strong: rgba(244, 241, 234, 0.18);
+
+  /* Warm Off-White Surfaces */
+  --paper: #F4F1EA;
+  --paper-elevated: #FAF8F4;
+  --paper-muted: #EAE5DB;
+  --paper-border: rgba(24, 26, 25, 0.11);
+  --paper-border-strong: rgba(24, 26, 25, 0.22);
+
+  /* Ink Tokens */
+  --ink-light: #F4F1EA;
+  --ink-light-muted: #B6B5AE;
+  --ink-light-subtle: #80827D;
+  --ink-dark: #181A19;
+  --ink-dark-muted: #525653;
+  --ink-dark-subtle: #787D79;
+
+  /* Subtle Sage Accents */
+  --sage: #7D9B84;
+  --sage-light: #A3BFA9;
+  --sage-dark: #496651;
+  --sage-tint: rgba(125, 155, 132, 0.13);
+  --sage-border: rgba(125, 155, 132, 0.35);
+
+  /* Editable Placeholder Markers */
+  --placeholder-bg: rgba(154, 129, 92, 0.10);
+  --placeholder-ink: #735A36;
+  --placeholder-ink-light: #D6BC92;
+  --placeholder-border: rgba(154, 129, 92, 0.42);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--charcoal-deep);
+    color: var(--ink-dark);
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--charcoal-deep);
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: var(--sage);
+    color: var(--charcoal-deep);
+  }
+}
+
+.font-display {
+  font-family: 'Space Grotesk', system-ui, sans-serif;
+}
+
+.font-serif-editorial {
+  font-family: 'Instrument Serif', Georgia, serif;
+}
+
+.font-sans-body {
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+}
+
+.font-mono-tech {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Subtle architectural grid for dark charcoal surfaces */
+.bg-architectural-grid {
+  background-image:
+    linear-gradient(to right, rgba(244, 241, 234, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(244, 241, 234, 0.035) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Subtle architectural grid for warm off-white surfaces */
+.bg-paper-grid {
+  background-image:
+    linear-gradient(to right, rgba(24, 26, 25, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(24, 26, 25, 0.04) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Refined overhead studio lighting — warm alabaster + subtle sage */
+.bg-studio-lighting {
+  background-image:
+    radial-gradient(65% 55% at 74% 32%, rgba(125, 155, 132, 0.14) 0%, rgba(125, 155, 132, 0.04) 45%, transparent 72%),
+    radial-gradient(50% 45% at 22% 18%, rgba(244, 241, 234, 0.06) 0%, transparent 70%);
+}
+
+/* Dashed warm-stone frame for editable placeholder slots */
+.placeholder-frame {
+  background-color: var(--placeholder-bg);
+  border: 1px dashed var(--placeholder-border);
+}
+
+/* Subtle scrollbars */
+::-webkit-scrollbar {
+  width: 9px;
+  height: 9px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--charcoal-deep);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #353936;
+  border-radius: 999px;
+  border: 2px solid var(--charcoal-deep);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--sage-dark);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
