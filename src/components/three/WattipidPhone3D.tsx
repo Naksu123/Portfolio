@@ -277,10 +277,6 @@ export function WattipidPhone3D({ compact = false }: WattipidPhone3DProps) {
             );
           })}
         </div>
-        <p className="mt-3 font-mono-tech text-[10px] leading-relaxed text-[var(--placeholder-ink-light)]">
-          Concept UI preview · Drop real Wattipid app screenshots in public/assets/projects/ and
-          add paths in src/data/projects.ts.
-        </p>
       </div>
     </div>
   );
